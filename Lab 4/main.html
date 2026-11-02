@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<head>
+    <title>Lab 4</title>
+</head>
+<body>
+    <h1>Todo App</h1>
+    <input type="text" id="input" placeholder="What needs doing?">
+    <button id="btn">Add</button>
+    
+    <div id="filter">
+        <button id="all">All</button> 
+        <button id="active">Active</button> 
+        <button id="completed">Completed</button>
+    </div>
+    
+    <ul id="list"></ul>
+    
+    <button id="clear">Clear completed</button> 
+    <button id="clearAll">Clear all</button>
+    <h6 id="count">0 items left</h6>
+
+    <template id="div">
+        <div>
+            <input type="checkbox" class="check"> 
+            <span class="name"></span> 
+            <button class="delete">delete</button>
+        </div>
+    </template>
+
+    <script src="main.js"></script>
+</body>
+</html>

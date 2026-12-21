@@ -4,7 +4,7 @@ const app = express()
 const mainRouter = require('./routes/mainRouter')
 
 const mongoose = require('mongoose')
-const uri = 'mongodb+srv://omarahemd2005_db_user:jt6uJtAX5X92kl8T@bludditdev.xq6pzxe.mongodb.net/BludditDb'
+const uri = ''
 
 const posts = require('./Models/databaseSchema').Post
 const comments = require('./Models/databaseSchema').Comment

@@ -1,0 +1,20 @@
+# Include any files or directories that you don't want to be copied to your
+# container here (e.g., local build artifacts, temporary files, etc.).
+#
+# For more help, visit the .dockerignore file reference guide at
+# https://docs.docker.com/go/build-context-dockerignore/
+
+# Ignore everything by default
+*
+
+# Allow only Lab 8-9 and its contents
+!/Lab 8-9
+!/Lab 8-9/**
+
+# Required by Dockerfile for `npm ci --omit=dev` (express & mongoose)
+!/package.json
+!/package-lock.json
+
+# Re-exclude env files even if placed inside Lab 8-9
+**/.env
+**/.env.*

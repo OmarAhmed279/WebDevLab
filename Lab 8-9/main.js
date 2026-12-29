@@ -4,7 +4,7 @@ const app = express()
 const mainRouter = require('./routes/mainRouter')
 
 const mongoose = require('mongoose')
-const uri = ''
+const uri = process.env.MONGO_URI
 
 const posts = require('./Models/databaseSchema').Post
 const comments = require('./Models/databaseSchema').Comment
@@ -48,6 +48,7 @@ app.use(express.json())
 
 app.use(mainRouter)
 
-app.listen(3000, () => {
-    console.log("Server running on localhost:3000")
+const PORT = process.env.PORT || 3000
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`)
 })

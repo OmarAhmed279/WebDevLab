@@ -21,4 +21,4 @@ jobs:
       - run: npm ci
       #- run: node Lab\ 8-9/main.js
       - name: Docker Build
-        run: docker build -t build
+        run: docker build -t build .

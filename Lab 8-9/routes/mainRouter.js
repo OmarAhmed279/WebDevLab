@@ -101,4 +101,8 @@ router.post("/posts/:id/comments", async (req, res) => {
     }
 })
 
+router.get("/api/health", (req, res) => {
+    res.status(200).json({ status: "ok" })
+})
+
 module.exports = router;

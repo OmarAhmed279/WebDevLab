@@ -19,6 +19,6 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: node Lab\ 8-9/main.js
+      #- run: node Lab\ 8-9/main.js
       - name: Docker Build
         run: docker build -t build

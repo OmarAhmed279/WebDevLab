@@ -49,6 +49,6 @@ app.use(express.json())
 app.use(mainRouter)
 
 const PORT = process.env.PORT || 3000
-app.listen(, () => {
+app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`)
 })
